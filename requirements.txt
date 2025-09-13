@@ -1,0 +1,16 @@
+opencv-python==4.8.1.78
+face-recognition==1.3.0
+numpy==1.26.4  # Updated for Python 3.12 compatibility
+Pillow==10.0.1
+dlib==19.24.2
+cmake==3.27.4
+
+# For better performance (optional)
+opencv-contrib-python==4.8.1.78
+
+# Installation command:
+# pip install -r requirements.txt
+
+# Note: Do not use dlib-binary; it's outdated.
+# For CUDA support (if you have NVIDIA GPU):
+# pip install face-recognition[gpu]
